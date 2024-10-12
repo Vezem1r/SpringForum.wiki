@@ -14,6 +14,7 @@ Run the build command to package your application:
 
 # Environment Configuration
 Example environment configuration could be found in `.env.example` file. Common variables include:
+```sh
 | Name | Explanation |
 |----------|:-------------:|------:|
 | SPRING_DATASOURCE_USERNAME | Database Username |
@@ -22,7 +23,7 @@ Example environment configuration could be found in `.env.example` file. Common 
 | SUPPORT_EMAIL |  SMTP App Email |
 | APP_PASSWORD | SMTP App Password |
 | JWT_SECRET_KEY | Key for Bearer token generation |
-
+```
 ## SMTP Account
 More info on how to create and setup SMTP could be found [here](https://support.google.com/mail/answer/185833?hl=en)
 
